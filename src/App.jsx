@@ -107,7 +107,6 @@ function App() {
         tag: key,
         value: value.description || value.value,
       }))
-      // 🔤 Sort alphabetically by the tag string name
       .sort((a, b) => a.tag.localeCompare(b.tag));
 
     setMetadata(formattedData);
